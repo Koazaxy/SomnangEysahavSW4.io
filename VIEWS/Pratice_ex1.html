@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking payment currency</title>
+    <!-- Link file styesheet -->
+     <link rel="stylesheet" href="../CSS/payment.css">
+</head>
+<body>
+    <form>
+    <h1>Booking payment currency</h1>
+            <div class="contanier">
+
+                <label for="payment"
+                >Payment:</label>
+                <input type="number" name="" placeholder="Enter your payment" id="Inputcurrency" required>
+                <script>
+    var Inputcurrency = prompt("1. Enter your studentid: ");
+    document.getElementById("payment").value = Inputcurrency;
+</script>
+                <button onclick="getPayment()" type="submit">Generate</button>
+            </div>
+    </form>
+    </body>
+    <script src="../JS/payment.js"></script>
+</html>
