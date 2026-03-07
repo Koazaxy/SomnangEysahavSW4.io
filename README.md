@@ -1,1 +1,22 @@
-# SomnangEysahavSW4.io
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>List Subject</title>
+    <link rel="stylesheet" href="../CSS/addlist.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>SYSTEAM ADD LIST SUBJECT</h1>
+      <div class="form-group">
+        <div class="a">
+          <input type="text" placeholder="Enter your subject" id="subject" />
+          <button type="submit" class="btn" onclick="addSubject()">Add</button>
+        </div>
+        <ul id="listsubject"></ul>
+      </div>
+    </div>
+  </body>
+  <script src="../JS/addlist.js"></script>
+</html>
